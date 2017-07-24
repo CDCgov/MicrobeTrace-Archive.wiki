@@ -16,3 +16,7 @@ MicrobeTrace is a desktop application that rendering existing data from high-ris
 * Histogram
 * Map
 * Sequences
+
+## [Contributing](https://github.com/CDCgov/MicrobeTRACE/wiki/Contributing)
+
+If you'd like to help but can't code, we could definitely use some help [documenting features](https://github.com/CDCgov/MicrobeTRACE/wiki/Unwritten-Documentation-Requirements)!
