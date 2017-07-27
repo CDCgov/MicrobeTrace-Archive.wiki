@@ -11,7 +11,7 @@ MicrobeTrace is a desktop application that renders existing data from high-risk 
 
 ### Views
 
-* Network
+* [Network](https://github.com/CDCgov/MicrobeTRACE/wiki/Network-View)
 * Table
 * Histogram
 * Map
