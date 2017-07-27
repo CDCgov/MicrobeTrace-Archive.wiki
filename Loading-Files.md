@@ -34,7 +34,7 @@ Any additional edge properties can be included as additional columns in the [edg
 
 2. Click the "Choose File" button.
 
-3. Navigate to an Edge CSV or FASTA file, and double-click on the file, or select (single-click) the file and then click "Open".
+3. Navigate to an [Edge CSV](https://github.com/CDCgov/MicrobeTRACE/wiki/Edge-CSVs), and double-click on the file, or select (single-click) the file and then click "Open".
 
 4. Click "Submit".
 
