@@ -7,6 +7,9 @@ MicrobeTrace is a desktop application that renders existing data from high-risk 
 
 ## [Inputs](https://github.com/CDCgov/MicrobeTRACE/wiki/Inputs)
 
+[Loading Files](https://github.com/CDCgov/MicrobeTRACE/wiki/Loading-Files)
+
+Types of Files:
 * [FASTA Files](https://github.com/CDCgov/MicrobeTRACE/wiki/FASTA-Files)
 * [Edge CSVs](https://github.com/CDCgov/MicrobeTRACE/wiki/Edge-CSVs)
 * [Node CSVs](https://github.com/CDCgov/MicrobeTRACE/wiki/Node-CSVs)
