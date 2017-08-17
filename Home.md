@@ -3,7 +3,7 @@ MicrobeTrace is a desktop application that renders existing data from high-risk 
 ## Before Use
 
 * [System Requirements](https://github.com/CDCgov/MicrobeTRACE/wiki/System-Requirements)
-* [Installation](https://github.com/CDCgov/MicrobeTRACE/wiki/Inputs)
+* [Installation](https://github.com/CDCgov/MicrobeTRACE/wiki/Installation)
 
 ## [Inputs](https://github.com/CDCgov/MicrobeTRACE/wiki/Inputs)
 
