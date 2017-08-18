@@ -18,7 +18,7 @@ Types of Files:
 
 * [Network](https://github.com/CDCgov/MicrobeTRACE/wiki/Network-View)
 * [Table](https://github.com/CDCgov/MicrobeTRACE/wiki/Table)
-* Histogram
+* [Histogram](https://github.com/CDCgov/MicrobeTRACE/wiki/Histogram)
 * Map
 * Sequences
 * Distance Matrix
@@ -27,4 +27,8 @@ Types of Files:
 
 ## [Contributing](https://github.com/CDCgov/MicrobeTRACE/wiki/Contributing)
 
-If you'd like to help but can't code, we could definitely use some help [documenting features](https://github.com/CDCgov/MicrobeTRACE/wiki/Unwritten-Documentation-Requirements)!
+If you'd like to help, contributions are most welcome! The simplest thing you can do is test the program and try to find bugs. If you catch one, please [file an issue](https://github.com/CDCgov/MicrobeTRACE/issues/new).
+
+We could definitely use some help [documenting features](https://github.com/CDCgov/MicrobeTRACE/wiki/Unwritten-Documentation-Requirements).
+
+If you can code and would like to submit patches, please read over the [Contributing page](https://github.com/CDCgov/MicrobeTRACE/wiki/Contributing#architecture) and [CDC's Contribution guidelines](https://github.com/CDCgov/MicrobeTRACE/blob/master/CONTRIBUTING.md#procedural-stuff).
