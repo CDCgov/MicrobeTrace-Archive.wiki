@@ -19,7 +19,7 @@ Types of Files:
 * [Network](https://github.com/CDCgov/MicrobeTRACE/wiki/Network-View)
 * [Table](https://github.com/CDCgov/MicrobeTRACE/wiki/Table)
 * [Histogram](https://github.com/CDCgov/MicrobeTRACE/wiki/Histogram)
-* Map
+* [Map](https://github.com/CDCgov/MicrobeTRACE/wiki/Map)
 * Sequences
 * Distance Matrix
 
