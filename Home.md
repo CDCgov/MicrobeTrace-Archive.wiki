@@ -17,10 +17,11 @@ Types of Files:
 ## Views
 
 * [Network](https://github.com/CDCgov/MicrobeTRACE/wiki/Network-View)
-* Table
+* [Table](https://github.com/CDCgov/MicrobeTRACE/wiki/Table)
 * Histogram
 * Map
 * Sequences
+* Distance Matrix
 
 ## [Troubleshooting](https://github.com/CDCgov/MicrobeTRACE/wiki/Troubleshooting)
 
