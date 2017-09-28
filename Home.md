@@ -24,7 +24,7 @@ Types of Files:
 * [Map](https://github.com/CDCgov/MicrobeTRACE/wiki/Map)
 * [Sequences](https://github.com/CDCgov/MicrobeTRACE/wiki/Sequences)
 * Distance Matrix
-* Flow Diagram
+* [Flow Diagram](https://github.com/CDCgov/MicrobeTRACE/wiki/Flow-Diagram)
 
 ## [Troubleshooting](https://github.com/CDCgov/MicrobeTRACE/wiki/Troubleshooting)
 
