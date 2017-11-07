@@ -23,8 +23,9 @@ Types of Files:
 * [Histogram](https://github.com/CDCgov/MicrobeTRACE/wiki/Histogram)
 * [Map](https://github.com/CDCgov/MicrobeTRACE/wiki/Map)
 * [Sequences](https://github.com/CDCgov/MicrobeTRACE/wiki/Sequences)
-* Distance Matrix
+* [Heatmap]()
 * [Flow Diagram](https://github.com/CDCgov/MicrobeTRACE/wiki/Flow-Diagram)
+* [3D Network]()
 
 ## [Troubleshooting](https://github.com/CDCgov/MicrobeTRACE/wiki/Troubleshooting)
 
