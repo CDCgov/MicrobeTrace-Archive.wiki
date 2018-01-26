@@ -1,0 +1,7 @@
+If the analysis includes a FASTA file with nucleotide sequences, MicrobeTrace offers a heatmap visualization of the calculated nucleotide genetic distance matrix. To display the heatmap, select "View" on the Menu bar and then select "Heatmap". This will open a new window showing the genetic distances in a heatmap matrix.
+
+(Note that rendering the genetic distance matrix takes a moment, so the window will appear blank at first. Once the computation is completed, the genetic distance heatmap matrix will appear.)
+
+Each cell in the matrix represents the genetic distance between two sequences in the dataset. The cells across the diagonal (bottom-left to top-right) represent a comparison of a sequence to itself (i.e., will have a genetic distance of zero, resulting in the visibly distinct diagonal line). The scale bar on the right of the heatmap indicates the color scheme used for the range of genetic distances in the dataset analyzed. The actual genetic distance value can be viewed by hovering the mouse pointer over the desired cell in the matrix. A pop-up bubble will show the IDs of the two sequences and their calculated genetic distance.
+
+The heatmap graphic can be saved as .png or .jpg image files by selecting File in the Menu bar, and Save Image. Use the Save dialog to navigate to the desired destination on your computer and type in a filename for the image to be saved. Select Save to save the image file. You can also export the raw distance matrix data as a .csv file.
