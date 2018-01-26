@@ -3,9 +3,9 @@ MicrobeTrace is a desktop application that renders existing data from high-risk 
 ## Before Use
 
 * [System Requirements](https://github.com/CDCgov/MicrobeTRACE/wiki/System-Requirements)
-* [Download MicrobeTrace](https://github.com/CDCgov/MicrobeTRACE/releases/latest)
+* [Download MicrobeTrace](https://github.com/CDCgov/MicrobeTRACE/releases/tag/v0.1.9)
 * [Installation](https://github.com/CDCgov/MicrobeTRACE/wiki/Installation)
-* [Download Sample Data](https://github.com/CDCgov/MicrobeTRACE/releases/download/v0.1.5/ExampleInputFiles.zip)
+* [Download Sample Data](https://github.com/CDCgov/MicrobeTRACE/releases/download/v0.1.9/examplefiles.zip)
 
 ## [Inputs](https://github.com/CDCgov/MicrobeTRACE/wiki/Inputs)
 
@@ -23,9 +23,9 @@ Types of Files:
 * [Histogram](https://github.com/CDCgov/MicrobeTRACE/wiki/Histogram)
 * [Map](https://github.com/CDCgov/MicrobeTRACE/wiki/Map)
 * [Sequences](https://github.com/CDCgov/MicrobeTRACE/wiki/Sequences)
-* [Heatmap]()
+* [Heatmap](https://github.com/CDCgov/MicrobeTRACE/wiki/Heatmap)
 * [Flow Diagram](https://github.com/CDCgov/MicrobeTRACE/wiki/Flow-Diagram)
-* [3D Network]()
+* [3D Network](https://github.com/CDCgov/MicrobeTRACE/wiki/3D-Network)
 
 ## [Troubleshooting](https://github.com/CDCgov/MicrobeTRACE/wiki/Troubleshooting)
 
@@ -33,6 +33,6 @@ Types of Files:
 
 If you'd like to help, contributions are most welcome! The simplest thing you can do is test the program and try to find bugs. If you catch one, please [file an issue](https://github.com/CDCgov/MicrobeTRACE/issues/new).
 
-We could definitely use some help [documenting features](https://github.com/CDCgov/MicrobeTRACE/wiki/Unwritten-Documentation-Requirements).
+We could also use some help [documenting features](https://github.com/CDCgov/MicrobeTRACE/wiki/Unwritten-Documentation-Requirements).
 
 If you can code and would like to submit patches, please read over the [Contributing page](https://github.com/CDCgov/MicrobeTRACE/wiki/Contributing#architecture) and [CDC's Contribution guidelines](https://github.com/CDCgov/MicrobeTRACE/blob/master/CONTRIBUTING.md#procedural-stuff).
