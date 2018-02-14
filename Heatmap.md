@@ -1,7 +1,23 @@
-If the analysis includes a FASTA file with nucleotide sequences, MicrobeTrace offers a heatmap visualization of the calculated nucleotide genetic distance matrix. To display the heatmap, select "View" on the Menu bar and then select "Heatmap". This will open a new window showing the genetic distances in a heatmap matrix.
+If you started with a FASTA file, MicrobeTrace offers a heatmap visualization.
 
-(Note that rendering the genetic distance matrix takes a moment, so the window will appear blank at first. Once the computation is completed, the genetic distance heatmap matrix will appear.)
+To see it, click on "View" the Menu bar (at the top of the screen), and the "Distance Matrix." This will open a new window. Note that rendering the Distance Matrix takes a moment, so the window will appear blank at first. Once the computation is completed, the matrix will appear.
+
+## Interpreting
 
 Each cell in the matrix represents the genetic distance between two sequences in the dataset. The cells across the diagonal (bottom-left to top-right) represent a comparison of a sequence to itself (i.e., will have a genetic distance of zero, resulting in the visibly distinct diagonal line). The scale bar on the right of the heatmap indicates the color scheme used for the range of genetic distances in the dataset analyzed. The actual genetic distance value can be viewed by hovering the mouse pointer over the desired cell in the matrix. A pop-up bubble will show the IDs of the two sequences and their calculated genetic distance.
 
-The heatmap graphic can be saved as .png or .jpg image files by selecting File in the Menu bar, and Save Image. Use the Save dialog to navigate to the desired destination on your computer and type in a filename for the image to be saved. Select Save to save the image file. You can also export the raw distance matrix data as a .csv file.
+You can see the actual distance metric by hovering over the desired cell in the matrix. A popup will show the IDs of the two sequences and their distances.
+
+## Modifying
+
+The heatmap can be customized to suit your styling preferences. Click on "Edit" and "Settings" to open the settings modal. You can select the [distance metric](https://github.com/CDCgov/MicrobeTRACE/wiki/Distance-Metrics) used to populate the heatmap.
+
+By default, the heatmap shows values emanating from bottom-left to top right, but this can be reconfigured to suit your use case by inverting either or both axes.
+
+The color scheme goes from dark blue in the low ranges to red in the high ranges, with an off-white in the middle. This was selected for aesthetic value and color-blind accessibility, but can be changed to suit other styling preferences. Simply click on the colors in the Color scheme row and select the desired replacement from the color picker widget.
+
+Finally, the heat map can show axis labels. This is disabled by default because it tends to create unreadable jumbles for more than a couple dozen sequences. If you have a reasonably small number of sequences, you might prefer to show the axis labels.
+
+## Exporting
+
+This graphic can be saved. To do this, click "File" in the Menu bar, and "Save Image". Use the Save dialog to navigate to the desired destination and type in a filename. The heatmap graphic can be saved as either a png or jpg image file. Click "Save" to save the file.
