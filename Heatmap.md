@@ -1,12 +1,12 @@
 If you started with a FASTA file, MicrobeTrace offers a heatmap visualization.
 
-To see it, click on "View" the Menu bar (at the top of the screen), and the "Distance Matrix." This will open a new window. Note that rendering the Distance Matrix takes a moment, so the window will appear blank at first. Once the computation is completed, the matrix will appear.
+To see it, click on "View" the Menu bar (at the top of the screen), and then "Heatmap". This will open a new window. Note that rendering the heatmap may take a moment, during which the window will appear blank. Once the computation is completed, the heatmap will appear.
 
 ## Interpreting
 
-Each cell in the matrix represents the genetic distance between two sequences in the dataset. The cells across the diagonal (bottom-left to top-right) represent a comparison of a sequence to itself (i.e., will have a genetic distance of zero, resulting in the visibly distinct diagonal line). The scale bar on the right of the heatmap indicates the color scheme used for the range of genetic distances in the dataset analyzed. The actual genetic distance value can be viewed by hovering the mouse pointer over the desired cell in the matrix. A pop-up bubble will show the IDs of the two sequences and their calculated genetic distance.
+Each cell in the heatmap represents the genetic distance between two sequences in the dataset. The cells across the diagonal (bottom-left to top-right) represent a comparison of a sequence to itself (i.e., will have a genetic distance of zero, resulting in the visibly distinct diagonal line). The scale bar on the right of the heatmap indicates the color scheme used for the range of genetic distances in the dataset analyzed. The actual genetic distance value can be viewed by hovering the mouse pointer over the desired cell in the matrix. A pop-up bubble will show the IDs of the two sequences and their calculated genetic distance.
 
-You can see the actual distance metric by hovering over the desired cell in the matrix. A popup will show the IDs of the two sequences and their distances.
+You can see the actual distance metric by hovering over the desired cell in the map. A popup will show the IDs of the two sequences and their distance.
 
 ## Modifying
 
