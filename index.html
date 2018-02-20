@@ -4,11 +4,11 @@
   <meta charset="utf-8" />
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title></title>
+  <title>MicrobeTrace - Help</title>
   <link rel="icon" href="img/image32.ico" />
-  <link rel="stylesheet" href="../../css/bootstrap.min.css" />
-  <link rel="stylesheet" href="../../css/alertify.min.css" />
-  <link rel="stylesheet" href="../../stylesheets/main.css" />
+  <link rel="stylesheet" type="text/css" href="../../../node_modules/bootstrap/dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" type="text/css" href="../../../node_modules/alertifyjs/build/css/alertify.min.css" />
+  <link rel="stylesheet" type="text/css" href="../../stylesheets/main.css" />
   <style>
     html {
       min-width: 666px;
@@ -56,7 +56,7 @@
       <div class="modal-content">
         <div class="modal-header">
           <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
-          <h4 class="modal-title">Help Configuration</h4>
+          <h4 class="modal-title">Help Settings</h4>
         </div>
         <div class="modal-body">
           <ul class="nav nav-tabs" role="tablist">
@@ -98,18 +98,11 @@
   require('bootstrap');
   const alertify = require('alertifyjs');
   const jetpack = require('fs-jetpack');
-  var marked = require('marked');
+  var showdown = require('showdown');
 
   window.hist = [];
 
   $(function(){
-
-    electron.ipcRenderer.on('deliver-manifest', (e, manifest) => {
-      $('title').text(manifest.productName + ' v. ' + manifest.version);
-      $('#AppName').html('<a href="#">'+manifest.productName+'</a>');
-      $('#AppVersion').html('<a href="#">'+manifest.version+'</a>');
-    });
-    electron.ipcRenderer.send('get-manifest');
 
     $('body').prepend(electron.ipcRenderer.sendSync('get-component', 'nav.html'));
 
@@ -133,7 +126,10 @@
 
     function renderPage(filename){
       $('#main_title').text(filename.replace('-', ' ').slice(0,-3));
-      $('#content').html(marked(electron.ipcRenderer.sendSync('get-component', 'help/' + filename)));
+      let converter = new showdown.Converter();
+      let md = electron.ipcRenderer.sendSync('get-component', 'help/' + filename);
+      let html = converter.makeHtml(md);
+      $('#content').html(html);
       $('#content p, #content ul').css('font-size', $('#font-size-slider').val() + 'px');
       $('#content a').click(clickedLink);
     }
@@ -148,9 +144,12 @@
       }
     });
 
-    $('#footer')
-      .html(marked(electron.ipcRenderer.sendSync('get-component', 'help/_Footer.md')))
-      .find('a').click(clickedLink);
+    electron.ipcRenderer.on('deliver-component', (e, md) => {
+      let converter = new showdown.Converter();
+      let html = converter.makeHtml(md);
+      $('#footer').html(html).find('a').click(clickedLink);
+    });
+    electron.ipcRenderer.send('get-component', 'help/_Footer.md')
   });
   </script>
 </body>
