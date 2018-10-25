@@ -7,7 +7,7 @@ For additional information, please see also the [User Manual](https://github.com
 * [System Requirements](https://github.com/CDCgov/MicrobeTRACE/wiki/System-Requirements)
 * [Download MicrobeTrace](https://github.com/CDCgov/MicrobeTRACE/releases/tag/v0.1.11)
 * [Installation](https://github.com/CDCgov/MicrobeTRACE/wiki/Installation)
-* [Download Sample Data](https://github.com/CDCgov/MicrobeTRACE/releases/download/v0.1.9/examplefiles.zip)
+* [Download Sample Data](https://github.com/CDCgov/MicrobeTRACE/releases/download/v0.2.1/MicrobeTraceDemoData.zip)
 
 ## [Inputs](https://github.com/CDCgov/MicrobeTRACE/wiki/Inputs)
 
